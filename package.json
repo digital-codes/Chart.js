@@ -106,7 +106,7 @@
         "eslint-plugin-html": "^7.1.0",
         "eslint-plugin-markdown": "^3.0.0",
         "esm": "^3.2.25",
-        "glob": "^8.0.3",
+        "glob": "^14.0.6",
         "jasmine-core": "^4.6.1",
         "karma": "^6.4.4",
         "karma-chrome-launcher": "^3.2.0",
